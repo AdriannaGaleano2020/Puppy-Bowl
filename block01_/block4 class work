@@ -1,0 +1,86 @@
+In which tag is the title "Photosynthesis" enclosed?
+
+Which tag is used to enclose a paragraph of text?
+
+What syntax differentiates an opening tag from a closing tag?
+
+An element is represented in HTML by the opening tag, the closing tag, and the content between them. Write the HTML for:
+
+an h1 element with the text Breaking news!
+an h2 element with the text Important documents leaked
+a title element with the text You'll never believe what you read
+a strong element with the text anonymous dentist
+an em element with the text recommended toothpaste
+Elements are considered to be nested when they are placed within another element. The parent element contains child elements. What is the parent of the h1?
+
+List the children of the body.
+
+How is indentation used to identify nested relationships?
+
+Compare these two lines of HTML. Which line is incorrect, and why?
+
+<p>Photosynthesis is a <em>process.</p></em>
+<p>Photosynthesis is a <em>process.</em></p>
+Headings
+<article>
+  <h1>Jaguar</h1>
+  <p>The jaguar is a large cat species.</p>
+  <h2>Taxonomy and Evolution</h2>
+  <h3>Taxonomy</h3>
+  <h3>Evolution</h3>
+  <h2>Behavior and Ecology</h2>
+  <h3>Ecological role</h3>
+  <h3>Hunting and diet</h3>
+  <h3>Social activity</h3>
+</article>
+What animal is this article about?
+How is a heading different from a paragraph?
+Which headings fall under "Behavior and Ecology"?
+HTML defines six different levels of headings. Which level is the highest or most important?
+What tag would be used for a 5th level heading?
+Lists
+<ol>
+  <li>Preheat the oven</li>
+  <li>Mix ingredients</li>
+  <li>Bake until golden brown</li>
+</ol>
+Should ingredients be mixed before or after preheating the oven?
+What is the difference between an ordered list and an unordered list?
+ol is the tag for an ordered list. What is the tag for an unordered list?
+Is ol or ul more appropriate for this example, and why?
+Give an example of a list where:
+ol is appropriate
+ul is appropriate
+Is there a limit to how many list items a list can contain?
+What does li stand for?
+Images
+<img
+  src="https://learndotresources.s3.amazonaws.com/workshop/5b68692105739d0004e2cfd4/cody.jpg"
+/>
+
+
+What is the name of the pug?
+Image tags are self-closing. How does the syntax differ from the tags you have seen so far?
+What is the value of the src attribute?
+What is the relationship between the src and the image that displays?
+Note
+
+The source of an image can either be an internet URL or a path to an image file on your computer. We'll get practice displaying local images!
+
+Links
+<a href="https://www.fullstackacademy.com/">Visit Fullstack Academy!</a>
+The anchor tag includes an href (hyperlink reference) attribute. What is the value of this attribute?
+
+Where will this link take a user when clicked on?
+
+What is the text that displays for this link?
+
+Does the text of a link have to be the same as the URL?
+
+Write the following link elements:
+
+#	URL	Text
+1	https://www.binarypiano.com	Binary Piano
+2	https://puginarug.com	Pug in a Rug
+3	https://longdogechallenge.com	Long Doge Challenge
+4	https://checkboxrace.com	Checkbox Race
