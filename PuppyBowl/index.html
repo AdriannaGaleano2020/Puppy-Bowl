@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/assets/http.png">
+    <link rel="stylesheet" href="index.css" />
+    <script src="index.js" defer></script>
+    <title>Puppy Bowl</title>
+</head>
+
+<body>
+    <div id="app"></div>
+        <template id="puppy-card-template">
+            <div class="puppy-card">
+                <img class="puppy-image" />
+                <h2 class="puppy-name"></h2>
+                <p class="puppy-breed"></p>
+                <p class="puppy-status"></p>
+            </div>
+        </template>
+        <div class="puppies"></div>
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const app = document.getElementById('app');
+                const puppiesContainer = document.querySelector('.puppies');
+
+                // Fetch puppy data from the API
+                fetch('https://fsa-puppy-bowl.herokuapp.com/api/2301-FTB-ET-WEB-AM/players')
+                    .then(response => response.json())
+                    .then(data => {
+                        const puppies = data.data.players;
+                        puppies.forEach(puppy => {
+                            const template = document.getElementById('puppy-card-template');
+                            const puppyCard = template.content.cloneNode(true);
+
+                            puppyCard.querySelector('.puppy-image').src = puppy.imageUrl;
+                            puppyCard.querySelector('.puppy-name').textContent = puppy.name;
+                            puppyCard.querySelector('.puppy-breed').textContent = `Breed: ${puppy.breed}`;
+                            puppyCard.querySelector('.puppy-status').textContent = `Status: ${puppy.status}`;
+
+                            puppiesContainer.appendChild(puppyCard);
+                        });
+                    })
+                    .catch(error => {
+                        console.error('Error fetching puppy data:', error);
+                        app.textContent = 'Failed to load puppy data.';
+                    });
+            });
+            </script>
+        <script>
+        </script>
+</body>
+
+</html>

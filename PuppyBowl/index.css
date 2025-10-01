@@ -1,0 +1,28 @@
+body {
+    background-color: #a979f5;
+    color: #0d091f;
+    text-align: center;
+}
+
+img {
+    width: 50%;
+}
+
+.puppy {
+    margin: 12px auto;
+    border: 2px solid rgb(207, 146, 146);
+    border-radius: 4px;
+    padding: 12px;
+}
+
+.puppies {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding: 10px;
+}
+@media (max-width: 600px) {
+    .puppies {
+        grid-template-columns: 1fr;
+    }
+}
